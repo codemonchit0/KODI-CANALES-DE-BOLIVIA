@@ -1,6 +1,10 @@
 #EXTM3U
 
+<<<<<<< HEAD
 #EXTINF:-1 tvg-id="RED UNO BOLIVIA" tvg-logo="https://i.ibb.co/q1DKLZf/RED-UNO-X-LA-PAZ-HD.jpg" group-title="CANALES DE BOLIVIA",RED UNO LPZ
+=======
+#EXTINF:-1 tvg-id="RED UNO BOLIVIA" tvg-logo="https://i.postimg.cc/vH36hTf6/RUNOlapaz.jpg" group-title="CANALES DE BOLIVIA",RED UNO LPZ
+>>>>>>> 9d1365e666568d07f7dee9ddc815a48b7f7e0316
 https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
 
 #EXTINF:-1 tvg-id="UNITEL BOLIVIA" tvg-logo="https://i.postimg.cc/2jZjpqLT/03unitelsd.jpg" group-title="CANALES DE BOLIVIA",UNITEL LP
