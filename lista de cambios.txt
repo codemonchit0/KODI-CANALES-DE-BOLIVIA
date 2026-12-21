@@ -597,5 +597,9 @@ vlc-
 -Correccion de iconos de miniaturas de los canales.
 -canales de cultura presentan inestabilidad.
 
+=========  Lunes 21 diciembre 2026 ==============
+-Correccion de canales premium.
+-actualizacion de series y peliculas.
+
 
 
